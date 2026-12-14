@@ -1,6 +1,7 @@
 # GMPS
 
 Garage Modular Power System (GMPS)
+
 An open-source, modular 24V power distribution and spatial lighting framework for garage doors.
 
 The Engineering Problem
