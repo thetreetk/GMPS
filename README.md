@@ -4,6 +4,7 @@ Garage Modular Power System (GMPS)
 An open-source, modular 24V power distribution and spatial lighting framework for garage doors.
 
 The Engineering Problem
+
 Commercial garage lighting kits treat a moving garage door like a surface to tape an extension cord to. 
 Fixed wire harnesses bend when the door folds, subjecting them to work hardening, cyclic fatigue, and eventual mechanical failure—creating severe risks for shorts and arcing.
 The Solution: Dual-Rail Pogo Pins & Spatial Telemetry
